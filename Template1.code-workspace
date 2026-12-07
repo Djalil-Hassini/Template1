@@ -1,0 +1,16 @@
+{
+  "folders": [
+	{
+		"path": "."
+	},
+	{
+		"path": "../CSS_PROJECT"
+	},
+	{
+		"path": "../HTML_PROJECT"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "Template1"
+  }
+}
